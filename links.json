@@ -1,22 +1,69 @@
 {
   "nome": "Prof. Uriel Castellanos",
-  "bio": "Educação Matemática • Pesquisa • Recursos Abertos",
+  "bio": "Professor e Pesquisador. Área: Matemática, Educação e Cultura Digital.",
   "foto": "https://github.com/urielcast.png",
-  "links": [
+  "rodape": "Recursos Educacionais Abertos • Cultura Livre",
+  "secoes": [
     {
-      "titulo": "História da Educação Matemática",
-      "icone": "📚",
-      "url": "https://urielcast.github.io/historia-da-educa-o-matematica/"
-    },
-    {
-      "titulo": "História da Matemática",
-      "icone": "📐",
-      "url": "https://urielcast.github.io/historia-da-matematica/"
-    },
-    {
-      "titulo": "Meu GitHub",
+      "titulo": "Pessoal",
       "icone": "💻",
-      "url": "https://github.com/urielcast"
+      "links": [
+        {
+          "titulo": "CV Lattes",
+          "subtitulo": "Currículo acadêmico CNPq",
+          "icone": "🎓",
+          "url": "https://busca-cv-lattes.cnpq.br/curriculo/6479213510946258"
+        },
+        {
+          "titulo": "Instagram",
+          "subtitulo": "@profurielcast",
+          "icone": "📸",
+          "url": "https://www.instagram.com/profurielcast/"
+        },
+        {
+          "titulo": "Eduplay (RNP)",
+          "subtitulo": "Canal de vídeos educacionais",
+          "icone": "▶️",
+          "url": "https://eduplay.rnp.br/app/canal/profurielcast"
+        },
+        {
+          "titulo": "Meu GitHub",
+          "subtitulo": "Repositórios e projetos abertos",
+          "icone": "💻",
+          "url": "https://github.com/urielcast"
+        }
+      ]
+    },
+    {
+      "titulo": "Sala de videoconferências",
+      "icone": "🧐",
+      "links": [
+        {
+          "titulo": "RNP-ECEM",
+          "subtitulo": "Sala de conferência web",
+          "icone": "🎥",
+          "url": "https://conferenciaweb.rnp.br/ufba/ecem",
+          "destaque": true
+        }
+      ]
+    },
+    {
+      "titulo": "Material didático (REA)",
+      "icone": "📖",
+      "links": [
+        {
+          "titulo": "História da Educação Matemática",
+          "subtitulo": "Material interativo aberto",
+          "icone": "📚",
+          "url": "https://urielcast.github.io/historia-da-educa-o-matematica/"
+        },
+        {
+          "titulo": "História da Matemática",
+          "subtitulo": "Material interativo aberto",
+          "icone": "📐",
+          "url": "https://urielcast.github.io/historia-da-matematica/"
+        }
+      ]
     }
   ]
 }

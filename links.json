@@ -1,0 +1,22 @@
+{
+  "nome": "Prof. Uriel Castellanos",
+  "bio": "Educação Matemática • Pesquisa • Recursos Abertos",
+  "foto": "https://github.com/urielcast.png",
+  "links": [
+    {
+      "titulo": "História da Educação Matemática",
+      "icone": "📚",
+      "url": "https://github.com/urielcast/historia-da-educa-o-matematica"
+    },
+    {
+      "titulo": "História da Matemática",
+      "icone": "📐",
+      "url": "https://github.com/urielcast/historia-da-matematica"
+    },
+    {
+      "titulo": "Meu GitHub",
+      "icone": "💻",
+      "url": "https://github.com/urielcast"
+    }
+  ]
+}

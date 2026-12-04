@@ -5,84 +5,90 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prof. Uriel Castellanos — Links</title>
   <meta name="description" content="Professor e Pesquisador. Área: Matemática, Educação e Cultura Digital. Links, sala de videoconferência e Recursos Educacionais Abertos." />
-  <meta name="theme-color" content="#0b1120" />
+  <meta name="theme-color" content="#09131c" />
 
   <!-- Open Graph / Compartilhamento em redes sociais -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://urielcast.github.io/profurielcast/" />
   <meta property="og:title" content="Prof. Uriel Castellanos — Links" />
   <meta property="og:description" content="Professor e Pesquisador. Área: Matemática, Educação e Cultura Digital." />
   <meta property="og:image" content="https://github.com/urielcast.png" />
 
   <!-- Favicon inline SVG -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b1120'/%3E%3Crect x='4' y='4' width='56' height='56' rx='13' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f8fafc' font-family='sans-serif' font-weight='700' font-size='24'%3EUC%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2385CED1'/%3E%3Cstop offset='100%25' stop-color='%233B6FD9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%2309131c'/%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f8fafc' font-family='sans-serif' font-weight='700' font-size='24'%3EUC%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
   <style>
+    /* Paleta 2027: Pantone Aqua Splash (#85CED1) + WGSN/Coloro Luminous Blue (#3B6FD9) + Meadowland Green (#6AA84F) */
     :root {
-      --bg-1: #090f1d;
-      --bg-2: #111b31;
-      --surface: rgba(255, 255, 255, 0.055);
-      --surface-hover: rgba(56, 189, 248, 0.12);
-      --surface-border: rgba(255, 255, 255, 0.11);
-      --surface-border-hover: rgba(56, 189, 248, 0.5);
-      --featured-bg: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(129, 140, 248, 0.18));
-      --featured-hover: linear-gradient(135deg, rgba(56, 189, 248, 0.28), rgba(129, 140, 248, 0.28));
-      --featured-border: rgba(56, 189, 248, 0.45);
-      --accent: #38bdf8;
-      --accent-2: #818cf8;
-      --accent-soft: rgba(56, 189, 248, 0.16);
-      --text-main: #f8fafc;
-      --text-secondary: #cbd5e1;
-      --text-muted: #94a3b8;
-      --heading-gradient: linear-gradient(95deg, #ffffff 0%, #bae6fd 100%);
-      --grid-line: rgba(255, 255, 255, 0.028);
-      --glow-1: rgba(56, 189, 248, 0.18);
-      --glow-2: rgba(129, 140, 248, 0.18);
-      --glow-3: rgba(14, 165, 233, 0.12);
-      --icon-bg: rgba(255, 255, 255, 0.08);
-      --shadow-card: 0 10px 28px -10px rgba(2, 6, 23, 0.6);
-      --shadow-hover: 0 14px 32px -10px rgba(56, 189, 248, 0.28);
-      --toast-bg: #1e293b;
-      --toast-border: rgba(56, 189, 248, 0.4);
-      --toast-text: #f8fafc;
-      --section-label: #7dd3fc;
-      --section-line: rgba(125, 211, 252, 0.35);
-      --focus-ring: #38bdf8;
+      --bg: #09131c;
+      --bg-elevated: #102030;
+      --surface: rgba(17, 32, 48, 0.74);
+      --surface-solid: #112030;
+      --surface-hover: rgba(24, 45, 66, 0.92);
+      --border: rgba(133, 206, 209, 0.16);
+      --border-hover: rgba(133, 206, 209, 0.52);
+      --accent: #85CED1;
+      --accent-2: #3B6FD9;
+      --accent-3: #6AA84F;
+      --accent-warm: #F26A21;
+      --accent-soft: rgba(133, 206, 209, 0.15);
+      --spotlight-bg: linear-gradient(145deg, rgba(133, 206, 209, 0.2) 0%, rgba(59, 111, 217, 0.26) 55%, rgba(17, 32, 48, 0.94) 100%);
+      --spotlight-border: rgba(133, 206, 209, 0.45);
+      --cta-bg: linear-gradient(135deg, #29696C 0%, #3B6FD9 100%);
+      --text-main: #f4fafa;
+      --text-secondary: #cbe1e3;
+      --text-muted: #8ea9b0;
+      --heading-gradient: linear-gradient(100deg, #ffffff 8%, #85CED1 62%, #9ebcf7 100%);
+      --grid-line: rgba(133, 206, 209, 0.045);
+      --glow-1: rgba(133, 206, 209, 0.18);
+      --glow-2: rgba(59, 111, 217, 0.22);
+      --icon-bg: rgba(133, 206, 209, 0.09);
+      --pill-bg: rgba(133, 206, 209, 0.07);
+      --domain-bg: rgba(9, 19, 28, 0.58);
+      --shadow-card: 0 12px 32px -14px rgba(0, 0, 0, 0.68);
+      --shadow-hover: 0 20px 42px -16px rgba(133, 206, 209, 0.24);
+      --toast-bg: #142636;
+      --toast-text: #f4fafa;
+      --focus-ring: #85CED1;
+      --cursor-glow: rgba(133, 206, 209, 0.14);
     }
 
     html[data-theme="light"] {
-      --bg-1: #f4f7fb;
-      --bg-2: #e8eff8;
-      --surface: rgba(255, 255, 255, 0.85);
-      --surface-hover: rgba(255, 255, 255, 0.98);
-      --surface-border: rgba(15, 23, 42, 0.09);
-      --surface-border-hover: rgba(2, 132, 199, 0.45);
-      --featured-bg: linear-gradient(135deg, rgba(14, 165, 233, 0.12), rgba(99, 102, 241, 0.12));
-      --featured-hover: linear-gradient(135deg, rgba(14, 165, 233, 0.2), rgba(99, 102, 241, 0.2));
-      --featured-border: rgba(2, 132, 199, 0.38);
-      --accent: #0284c7;
-      --accent-2: #4f46e5;
-      --accent-soft: rgba(2, 132, 199, 0.12);
-      --text-main: #0f172a;
-      --text-secondary: #334155;
-      --text-muted: #64748b;
-      --heading-gradient: linear-gradient(95deg, #0f172a 0%, #0369a1 100%);
-      --grid-line: rgba(15, 23, 42, 0.035);
-      --glow-1: rgba(56, 189, 248, 0.2);
-      --glow-2: rgba(129, 140, 248, 0.16);
-      --glow-3: rgba(14, 165, 233, 0.12);
-      --icon-bg: rgba(15, 23, 42, 0.055);
-      --shadow-card: 0 4px 18px -6px rgba(15, 23, 42, 0.08);
-      --shadow-hover: 0 14px 28px -10px rgba(2, 132, 199, 0.2);
-      --toast-bg: #0f172a;
-      --toast-border: rgba(56, 189, 248, 0.35);
-      --toast-text: #f8fafc;
-      --section-label: #0369a1;
-      --section-line: rgba(3, 105, 161, 0.25);
-      --focus-ring: #0284c7;
+      --bg: #eef5f6;
+      --bg-elevated: #e1eff1;
+      --surface: rgba(255, 255, 255, 0.9);
+      --surface-solid: #ffffff;
+      --surface-hover: #ffffff;
+      --border: rgba(41, 105, 108, 0.14);
+      --border-hover: rgba(59, 111, 217, 0.45);
+      --accent: #29696C;
+      --accent-2: #3B6FD9;
+      --accent-3: #6AA84F;
+      --accent-warm: #F26A21;
+      --accent-soft: rgba(133, 206, 209, 0.28);
+      --spotlight-bg: linear-gradient(145deg, rgba(133, 206, 209, 0.24) 0%, rgba(59, 111, 217, 0.12) 58%, rgba(255, 255, 255, 0.96) 100%);
+      --spotlight-border: rgba(41, 105, 108, 0.32);
+      --cta-bg: linear-gradient(135deg, #29696C 0%, #3B6FD9 100%);
+      --text-main: #12232b;
+      --text-secondary: #334e57;
+      --text-muted: #5a7680;
+      --heading-gradient: linear-gradient(100deg, #12232b 10%, #29696C 58%, #3B6FD9 100%);
+      --grid-line: rgba(41, 105, 108, 0.045);
+      --glow-1: rgba(133, 206, 209, 0.34);
+      --glow-2: rgba(59, 111, 217, 0.14);
+      --icon-bg: rgba(133, 206, 209, 0.2);
+      --pill-bg: rgba(41, 105, 108, 0.06);
+      --domain-bg: rgba(41, 105, 108, 0.07);
+      --shadow-card: 0 6px 24px -10px rgba(18, 35, 43, 0.1);
+      --shadow-hover: 0 18px 34px -14px rgba(59, 111, 217, 0.18);
+      --toast-bg: #12232b;
+      --toast-text: #f4fafa;
+      --focus-ring: #3B6FD9;
+      --cursor-glow: rgba(133, 206, 209, 0.22);
     }
 
     * {
@@ -97,39 +103,67 @@
 
     body {
       font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-1);
+      background-color: var(--bg);
       background-image:
-        radial-gradient(circle at 14% 12%, var(--glow-1), transparent 42%),
-        radial-gradient(circle at 86% 22%, var(--glow-2), transparent 44%),
-        radial-gradient(circle at 50% 96%, var(--glow-3), transparent 46%),
+        radial-gradient(ellipse 60% 45% at 12% 8%, var(--glow-1), transparent 70%),
+        radial-gradient(ellipse 55% 45% at 88% 14%, var(--glow-2), transparent 70%),
         linear-gradient(var(--grid-line) 1px, transparent 1px),
         linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
       color: var(--text-main);
       min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      padding: 28px 16px 48px;
+      padding: 28px 18px 52px;
       -webkit-font-smoothing: antialiased;
       transition: background-color 0.28s ease, color 0.28s ease;
     }
 
-    .container {
+    .shell {
       width: 100%;
-      max-width: 540px;
+      max-width: 960px;
+      margin: 0 auto;
       display: flex;
       flex-direction: column;
-      align-items: center;
+      gap: 24px;
     }
 
-    /* Barra superior discreta */
+    /* Barra superior */
     .topbar {
-      width: 100%;
       display: flex;
-      justify-content: flex-end;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-3);
+      box-shadow: 0 0 10px var(--accent-3);
+    }
+
+    .topbar-actions {
+      display: flex;
       align-items: center;
       gap: 8px;
-      margin-bottom: 12px;
     }
 
     .icon-btn {
@@ -137,12 +171,12 @@
       align-items: center;
       gap: 6px;
       height: 36px;
-      padding: 0 12px;
+      padding: 0 13px;
       border-radius: 999px;
-      border: 1px solid var(--surface-border);
+      border: 1px solid var(--border);
       background: var(--surface);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       color: var(--text-secondary);
       font-family: inherit;
       font-size: 0.8rem;
@@ -153,17 +187,9 @@
 
     .icon-btn:hover {
       background: var(--surface-hover);
-      border-color: var(--surface-border-hover);
+      border-color: var(--border-hover);
       color: var(--text-main);
       transform: translateY(-1px);
-    }
-
-    .icon-btn:focus-visible,
-    .link-card:focus-visible,
-    .copy-link-btn:focus-visible,
-    .filter-pill:focus-visible {
-      outline: 2px solid var(--focus-ring);
-      outline-offset: 2px;
     }
 
     .icon-btn svg {
@@ -172,42 +198,101 @@
       flex-shrink: 0;
     }
 
-    /* Perfil */
-    .profile {
-      text-align: center;
-      margin-bottom: 26px;
+    .icon-btn:focus-visible,
+    .bento-card:focus-visible,
+    .spotlight-cta:focus-visible,
+    .copy-link-btn:focus-visible,
+    .filter-pill:focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
+    }
+
+    /* Hero Bento (2 colunas no desktop) */
+    .hero-bento {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 16px;
       animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
-    .avatar-ring {
-      display: inline-block;
-      padding: 4px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      box-shadow: 0 0 32px rgba(56, 189, 248, 0.28);
-      margin-bottom: 16px;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    .hero-bento.single-col {
+      grid-template-columns: 1fr;
     }
 
-    .avatar-ring:hover {
-      transform: scale(1.03);
-      box-shadow: 0 0 38px rgba(56, 189, 248, 0.42);
+    .profile-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    /* Curva geométrica decorativa sutil (referência à Matemática) */
+    .profile-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 95% 10%, rgba(56, 189, 248, 0.14), transparent 46%),
+        radial-gradient(circle at 5% 95%, rgba(129, 140, 248, 0.12), transparent 45%);
+      pointer-events: none;
+    }
+
+    .profile-top {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .avatar-frame {
+      flex-shrink: 0;
+      padding: 3px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow: 0 12px 28px -8px rgba(56, 189, 248, 0.38);
     }
 
     .avatar {
       display: block;
-      width: 108px;
-      height: 108px;
-      border-radius: 50%;
+      width: 96px;
+      height: 96px;
+      border-radius: 21px;
       object-fit: cover;
-      border: 3px solid var(--bg-1);
-      background: var(--bg-2);
+      border: 3px solid var(--bg);
+      background: var(--bg-elevated);
+    }
+
+    .profile-info {
+      min-width: 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 6px;
     }
 
     h1 {
-      font-size: 1.72rem;
-      font-weight: 800;
-      letter-spacing: -0.025em;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
       margin-bottom: 8px;
       background: var(--heading-gradient);
       -webkit-background-clip: text;
@@ -216,42 +301,193 @@
     }
 
     .bio {
-      font-size: 0.96rem;
+      font-size: 0.94rem;
       line-height: 1.55;
       color: var(--text-secondary);
-      max-width: 430px;
-      margin: 0 auto;
+      max-width: 48ch;
     }
 
-    /* Pílulas de filtro por seção */
-    .section-filters {
-      width: 100%;
+    .profile-meta {
+      position: relative;
       display: flex;
       flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 10px;
+    }
+
+    /* Card de Destaque no Hero Bento */
+    .spotlight-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--spotlight-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--spotlight-border);
+      border-radius: 26px;
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .spotlight-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .spotlight-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-3);
+      box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);
+      animation: pulse 2s infinite;
+    }
+
+    .spotlight-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--icon-bg);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.45rem;
+    }
+
+    .spotlight-body h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .spotlight-body p {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    .spotlight-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .spotlight-cta {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
       justify-content: center;
       gap: 8px;
-      margin-bottom: 24px;
+      padding: 11px 16px;
+      border-radius: 14px;
+      background: var(--cta-bg);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      box-shadow: 0 10px 24px -8px rgba(56, 189, 248, 0.55);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+
+    .spotlight-cta:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    .spotlight-copy {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .spotlight-copy:hover {
+      border-color: var(--border-hover);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    /* Filtros de categoria */
+    .filters-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
       animation: fadeUp 0.55s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .section-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .filter-pill {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 7px 13px;
-      border-radius: 999px;
-      border: 1px solid var(--surface-border);
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
       background: var(--surface);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       color: var(--text-secondary);
       font-family: inherit;
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.2s ease;
     }
 
     .filter-pill:hover {
-      border-color: var(--surface-border-hover);
+      border-color: var(--border-hover);
       color: var(--text-main);
     }
 
@@ -261,168 +497,179 @@
       color: var(--accent);
     }
 
-    /* Seções e cartões */
+    .pill-count {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--text-muted);
+    }
+
+    .filter-pill.active .pill-count {
+      background: rgba(56, 189, 248, 0.2);
+      color: var(--accent);
+    }
+
+    /* Seções Bento */
     .sections {
-      width: 100%;
       display: flex;
       flex-direction: column;
-      gap: 26px;
+      gap: 28px;
     }
 
     .section-block {
       animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
-    .section-title {
+    .section-header {
       display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-family: "Space Grotesk", sans-serif;
+      display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-size: 0.78rem;
+      font-size: 0.92rem;
       font-weight: 700;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--section-label);
-      margin-bottom: 12px;
-      padding-left: 4px;
+      color: var(--text-secondary);
     }
 
-    .section-title::after {
-      content: "";
+    .section-line {
       flex: 1;
       height: 1px;
-      background: linear-gradient(90deg, var(--section-line), transparent);
-      margin-left: 6px;
+      background: linear-gradient(90deg, var(--border), transparent);
     }
 
-    .links-list {
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
+    /* Grade Bento de links */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 14px;
     }
 
-    .link-row {
+    .bento-grid.two-cols {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bento-grid.one-col {
+      grid-template-columns: 1fr;
+    }
+
+    .card-wrapper {
       position: relative;
       display: flex;
-      align-items: stretch;
     }
 
-    .link-card {
+    .bento-card {
+      position: relative;
+      overflow: hidden;
       flex: 1;
       display: flex;
-      align-items: center;
-      gap: 14px;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 20px;
+      border-radius: 22px;
       background: var(--surface);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
       color: var(--text-main);
       text-decoration: none;
-      padding: 14px 52px 14px 16px;
-      border-radius: 16px;
-      border: 1px solid var(--surface-border);
       box-shadow: var(--shadow-card);
       transition:
-        transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
-        background 0.22s ease,
-        border-color 0.22s ease,
-        box-shadow 0.22s ease;
+        transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.24s ease,
+        background 0.24s ease,
+        box-shadow 0.24s ease;
     }
 
-    .link-card:hover {
+    /* Brilho sutil que acompanha o cursor */
+    .bento-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), var(--cursor-glow), transparent 65%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+
+    .bento-card:hover::after {
+      opacity: 1;
+    }
+
+    .bento-card:hover {
       background: var(--surface-hover);
-      border-color: var(--surface-border-hover);
-      transform: translateY(-2px);
+      border-color: var(--border-hover);
+      transform: translateY(-3px);
       box-shadow: var(--shadow-hover);
     }
 
-    .link-card.featured {
-      background: var(--featured-bg);
-      border-color: var(--featured-border);
+    .bento-card.featured {
+      background: var(--spotlight-bg);
+      border-color: var(--spotlight-border);
     }
 
-    .link-card.featured:hover {
-      background: var(--featured-hover);
-      border-color: var(--accent);
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
     }
 
     .link-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
       background: var(--icon-bg);
+      border: 1px solid var(--border);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.3rem;
+      font-size: 1.35rem;
       flex-shrink: 0;
       transition: transform 0.22s ease;
     }
 
-    .link-card:hover .link-icon {
-      transform: scale(1.06);
+    .bento-card:hover .link-icon {
+      transform: scale(1.07) rotate(-2deg);
     }
 
-    .link-text {
-      flex: 1;
-      text-align: left;
-      min-width: 0;
-    }
-
-    .link-title-line {
-      display: flex;
+    .card-corner-spacer {
+      display: inline-flex;
       align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .link-title {
-      font-size: 0.98rem;
-      font-weight: 700;
-      color: var(--text-main);
-      line-height: 1.3;
-    }
-
-    .featured-badge {
-      font-size: 0.66rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.32);
-    }
-
-    .link-subtitle {
-      display: block;
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-top: 3px;
-      line-height: 1.35;
+      gap: 6px;
+      padding-right: 36px;
     }
 
     .link-arrow {
-      position: absolute;
-      right: 46px;
-      top: 50%;
-      transform: translateY(-50%);
       display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
       color: var(--text-muted);
-      pointer-events: none;
       transition: transform 0.2s ease, color 0.2s ease;
     }
 
-    .link-row:hover .link-arrow {
+    .card-wrapper:hover .link-arrow {
       color: var(--accent);
-      transform: translate(2px, calc(-50% - 2px));
+      transform: translate(2px, -2px);
     }
 
-    /* Botão discreto para copiar o URL de um link específico */
     .copy-link-btn {
       position: absolute;
-      right: 10px;
-      top: 50%;
-      transform: translateY(-50%);
+      top: 20px;
+      right: 18px;
       width: 30px;
       height: 30px;
       border-radius: 9px;
@@ -433,12 +680,13 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
+      z-index: 2;
       transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
     }
 
     .copy-link-btn:hover {
       background: var(--icon-bg);
-      border-color: var(--surface-border);
+      border-color: var(--border);
       color: var(--accent);
     }
 
@@ -447,38 +695,115 @@
       height: 14px;
     }
 
-    /* Estado de carregamento (skeleton) */
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .link-title-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .link-title {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.06rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .featured-badge {
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+
+    .link-subtitle {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .domain-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--domain-bg);
+      padding: 3px 9px;
+      border-radius: 8px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      max-width: 100%;
+    }
+
+    /* Skeleton */
+    .skeleton-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 14px;
+    }
+
     .skeleton-card {
-      height: 74px;
-      border-radius: 16px;
+      height: 158px;
+      border-radius: 22px;
       background: linear-gradient(90deg, var(--surface) 25%, rgba(148, 163, 184, 0.14) 50%, var(--surface) 75%);
       background-size: 200% 100%;
       animation: shimmer 1.4s infinite;
     }
 
     footer {
-      margin-top: 42px;
+      margin-top: 16px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
       font-size: 0.8rem;
       color: var(--text-muted);
-      text-align: center;
-      line-height: 1.5;
-      opacity: 0.9;
     }
 
-    /* Toast de confirmação */
+    .footer-note {
+      font-size: 0.76rem;
+      opacity: 0.85;
+    }
+
+    /* Toast */
     .toast {
       position: fixed;
-      bottom: 22px;
+      bottom: 24px;
       left: 50%;
       transform: translate(-50%, 16px);
       background: var(--toast-bg);
       color: var(--toast-text);
-      border: 1px solid var(--toast-border);
-      padding: 10px 16px;
+      border: 1px solid var(--border-hover);
+      padding: 10px 18px;
       border-radius: 999px;
       font-size: 0.84rem;
       font-weight: 600;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.38);
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.22s ease, transform 0.22s ease;
@@ -491,7 +816,7 @@
     }
 
     @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(10px); }
+      from { opacity: 0; transform: translateY(12px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
@@ -500,12 +825,37 @@
       100% { background-position: -200% 0; }
     }
 
-    @media (max-width: 440px) {
-      body { padding: 20px 14px 40px; }
-      h1 { font-size: 1.5rem; }
-      .avatar { width: 96px; height: 96px; }
-      .link-card { padding: 13px 48px 13px 14px; }
-      .link-arrow { right: 42px; }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.65); }
+      70% { box-shadow: 0 0 0 7px rgba(52, 211, 153, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+    }
+
+    @media (max-width: 780px) {
+      .hero-bento {
+        grid-template-columns: 1fr;
+      }
+      .bento-grid.two-cols {
+        grid-template-columns: 1fr;
+      }
+      .profile-top {
+        flex-direction: column;
+        text-align: center;
+      }
+      .profile-meta {
+        justify-content: center;
+      }
+      footer {
+        justify-content: center;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 18px 14px 40px; }
+      .profile-card, .spotlight-card { padding: 20px; border-radius: 22px; }
+      .avatar { width: 86px; height: 86px; }
+      .bento-grid { grid-template-columns: 1fr; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -518,51 +868,74 @@
   </style>
 </head>
 <body>
-  <main class="container">
+  <main class="shell">
     <div class="topbar">
-      <button id="shareBtn" class="icon-btn" type="button" aria-label="Compartilhar esta página">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="18" cy="5" r="3"></circle>
-          <circle cx="6" cy="12" r="3"></circle>
-          <circle cx="18" cy="19" r="3"></circle>
-          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-        </svg>
-        <span>Compartilhar</span>
-      </button>
-      <button id="themeBtn" class="icon-btn" type="button" aria-label="Alternar entre tema claro e escuro">
-        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="5"></circle>
-          <line x1="12" y1="1" x2="12" y2="3"></line>
-          <line x1="12" y1="21" x2="12" y2="23"></line>
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-          <line x1="1" y1="12" x2="3" y2="12"></line>
-          <line x1="21" y1="12" x2="23" y2="12"></line>
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-        </svg>
-        <span id="themeLabel">Claro</span>
-      </button>
+      <div class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>urielcast.github.io/profurielcast</span>
+      </div>
+      <div class="topbar-actions">
+        <button id="shareBtn" class="icon-btn" type="button" aria-label="Compartilhar esta página">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span>Compartilhar</span>
+        </button>
+        <button id="themeBtn" class="icon-btn" type="button" aria-label="Alternar entre tema claro e escuro">
+          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span id="themeLabel">Claro</span>
+        </button>
+      </div>
     </div>
 
-    <header class="profile">
-      <div class="avatar-ring">
-        <img id="foto" class="avatar" alt="Foto de perfil" />
-      </div>
-      <h1 id="nome">Prof. Uriel Castellanos</h1>
-      <p id="bio" class="bio"></p>
-    </header>
+    <section id="heroBento" class="hero-bento">
+      <header class="profile-card">
+        <div class="profile-top">
+          <div class="avatar-frame">
+            <img id="foto" class="avatar" alt="Foto de perfil" />
+          </div>
+          <div class="profile-info">
+            <span class="eyebrow">Hub Acadêmico &amp; REA</span>
+            <h1 id="nome">Prof. Uriel Castellanos</h1>
+            <p id="bio" class="bio"></p>
+          </div>
+        </div>
+        <div id="profileMeta" class="profile-meta"></div>
+      </header>
 
-    <div id="sectionFilters" class="section-filters" role="tablist" aria-label="Filtrar links por categoria"></div>
+      <aside id="spotlightSlot" class="spotlight-card" aria-label="Link em destaque"></aside>
+    </section>
+
+    <div class="filters-bar">
+      <div id="sectionFilters" class="section-filters" role="tablist" aria-label="Filtrar links por categoria"></div>
+    </div>
 
     <div id="sections" class="sections" aria-live="polite">
-      <div class="skeleton-card"></div>
-      <div class="skeleton-card"></div>
-      <div class="skeleton-card"></div>
+      <div class="skeleton-grid">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
     </div>
 
-    <footer id="rodape"></footer>
+    <footer>
+      <span id="rodape"></span>
+      <span class="footer-note">Links abrem em janela dedicada — feche para voltar</span>
+    </footer>
   </main>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -572,69 +945,81 @@
     // (por exemplo, ao abrir o index.html direto do computador sem servidor).
     // No GitHub Pages, o arquivo links.json é carregado automaticamente.
     const FALLBACK_DATA = {
-      nome: "Prof. Uriel Castellanos",
-      bio: "Professor e Pesquisador. Área: Matemática, Educação e Cultura Digital.",
-      foto: "https://github.com/urielcast.png",
-      rodape: "Recursos Educacionais Abertos • Cultura Livre",
-      secoes: [
+      "nome": "Prof. Uriel Castellanos",
+      "bio": "Professor e Pesquisador. Área: Matemática, Educação e Cultura Digital.",
+      "foto": "https://github.com/urielcast.png",
+      "rodape": "Recursos Educacionais Abertos • Cultura Livre",
+      "secoes": [
         {
-          titulo: "Pessoal",
-          icone: "💻",
-          links: [
+          "titulo": "Pessoal",
+          "icone": "💻",
+          "links": [
             {
-              titulo: "CV Lattes",
-              subtitulo: "Currículo acadêmico CNPq",
-              icone: "🎓",
-              url: "https://busca-cv-lattes.cnpq.br/curriculo/6479213510946258"
+              "titulo": "CV Lattes",
+              "subtitulo": "Currículo acadêmico CNPq",
+              "icone": "🎓",
+              "url": "https://busca-cv-lattes.cnpq.br/curriculo/6479213510946258"
             },
             {
-              titulo: "Instagram",
-              subtitulo: "@profurielcast",
-              icone: "📸",
-              url: "https://www.instagram.com/profurielcast/"
+              "titulo": "Instagram",
+              "subtitulo": "@profurielcast",
+              "icone": "📸",
+              "url": "https://www.instagram.com/profurielcast/"
             },
             {
-              titulo: "Eduplay (RNP)",
-              subtitulo: "Canal de vídeos educacionais",
-              icone: "▶️",
-              url: "https://eduplay.rnp.br/app/canal/profurielcast"
+              "titulo": "Eduplay (RNP)",
+              "subtitulo": "Canal de vídeos educacionais",
+              "icone": "▶️",
+              "url": "https://eduplay.rnp.br/app/canal/profurielcast"
             },
             {
-              titulo: "Meu GitHub",
-              subtitulo: "Repositórios e projetos abertos",
-              icone: "💻",
-              url: "https://github.com/urielcast"
+              "titulo": "Meu GitHub",
+              "subtitulo": "Repositórios e projetos abertos",
+              "icone": "💻",
+              "url": "https://github.com/urielcast"
             }
           ]
         },
         {
-          titulo: "Sala de videoconferências",
-          icone: "🧐",
-          links: [
+          "titulo": "Utilidades",
+          "icone": "🧰",
+          "links": [
             {
-              titulo: "RNP-ECEM",
-              subtitulo: "Sala de conferência web",
-              icone: "🎥",
-              url: "https://conferenciaweb.rnp.br/ufba/ecem",
-              destaque: true
+              "titulo": "Calendário UESC 2027",
+              "subtitulo": "Calendário Acadêmico 2027",
+              "icone": "📅",
+              "url": "https://urielcast.github.io/Calendario-2027-UESC/"
             }
           ]
         },
         {
-          titulo: "Material didático (REA)",
-          icone: "📖",
-          links: [
+          "titulo": "Sala de videoconferências",
+          "icone": "🧐",
+          "links": [
             {
-              titulo: "História da Educação Matemática",
-              subtitulo: "Material interativo aberto",
-              icone: "📚",
-              url: "https://urielcast.github.io/historia-da-educa-o-matematica/"
+              "titulo": "RNP-ECEM",
+              "subtitulo": "Sala de conferência web",
+              "icone": "🎥",
+              "url": "https://conferenciaweb.rnp.br/ufba/ecem",
+              "destaque": true
+            }
+          ]
+        },
+        {
+          "titulo": "Material didático (REA)",
+          "icone": "📖",
+          "links": [
+            {
+              "titulo": "História da Educação Matemática",
+              "subtitulo": "Material interativo aberto",
+              "icone": "📚",
+              "url": "https://urielcast.github.io/historia-da-educa-o-matematica/"
             },
             {
-              titulo: "História da Matemática",
-              subtitulo: "Material interativo aberto",
-              icone: "📐",
-              url: "https://urielcast.github.io/historia-da-matematica/"
+              "titulo": "História da Matemática",
+              "subtitulo": "Material interativo aberto",
+              "icone": "📐",
+              "url": "https://urielcast.github.io/historia-da-matematica/"
             }
           ]
         }
@@ -645,7 +1030,7 @@
       "data:image/svg+xml," +
       encodeURIComponent(
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">' +
-        '<rect width="120" height="120" fill="#111b31"/>' +
+        '<rect width="120" height="120" fill="#0d1424"/>' +
         '<text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#38bdf8" font-family="sans-serif" font-weight="700" font-size="40">UC</text>' +
         '</svg>'
       );
@@ -653,6 +1038,42 @@
     let activeFilter = "all";
     let pageData = null;
     let toastTimer = null;
+
+    function openLargeWindow(url) {
+      const availW = window.screen.availWidth || window.innerWidth;
+      const availH = window.screen.availHeight || window.innerHeight;
+      const width = Math.min(1280, Math.round(availW * 0.9));
+      const height = Math.min(860, Math.round(availH * 0.9));
+      const left = Math.round((availW - width) / 2) + (window.screen.availLeft || 0);
+      const top = Math.round((availH - height) / 2) + (window.screen.availTop || 0);
+      const features = `popup=yes,width=${width},height=${height},left=${left},top=${top},resizable=yes,scrollbars=yes`;
+      const win = window.open(url, "_blank", features);
+      if (win) {
+        try {
+          win.opener = null;
+          win.focus();
+        } catch (err) {}
+      } else {
+        window.open(url, "_blank", "noopener,noreferrer");
+      }
+    }
+
+    function attachPopupClick(anchor, url) {
+      anchor.addEventListener("click", e => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        if (window.innerWidth <= 768) return;
+        e.preventDefault();
+        openLargeWindow(url);
+      });
+    }
+
+    function extractDomain(url) {
+      try {
+        return new URL(url).hostname.replace(/^www\./, "");
+      } catch (e) {
+        return url;
+      }
+    }
 
     function showToast(message) {
       const toast = document.getElementById("toast");
@@ -689,7 +1110,6 @@
       document.body.removeChild(textarea);
     }
 
-    // Tema claro / escuro
     function applyTheme(theme) {
       document.documentElement.setAttribute("data-theme", theme);
       const label = document.getElementById("themeLabel");
@@ -698,11 +1118,11 @@
 
       if (theme === "light") {
         label.textContent = "Escuro";
-        if (metaTheme) metaTheme.setAttribute("content", "#f4f7fb");
+        if (metaTheme) metaTheme.setAttribute("content", "#eef5f6");
         icon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
       } else {
         label.textContent = "Claro";
-        if (metaTheme) metaTheme.setAttribute("content", "#090f1d");
+        if (metaTheme) metaTheme.setAttribute("content", "#09131c");
         icon.innerHTML =
           '<circle cx="12" cy="12" r="5"></circle>' +
           '<line x1="12" y1="1" x2="12" y2="3"></line>' +
@@ -749,6 +1169,118 @@
       });
     }
 
+    function findFeaturedLink(secoes) {
+      for (const secao of secoes) {
+        for (const item of secao.links || []) {
+          if (item.destaque) {
+            return { item, secaoTitulo: secao.titulo };
+          }
+        }
+      }
+      return null;
+    }
+
+    function renderSpotlight(secoes) {
+      const hero = document.getElementById("heroBento");
+      const slot = document.getElementById("spotlightSlot");
+      const featured = findFeaturedLink(secoes);
+
+      if (!featured) {
+        slot.style.display = "none";
+        hero.classList.add("single-col");
+        return;
+      }
+
+      slot.style.display = "flex";
+      hero.classList.remove("single-col");
+      slot.innerHTML = "";
+
+      const { item, secaoTitulo } = featured;
+
+      const head = document.createElement("div");
+      head.className = "spotlight-head";
+
+      const pill = document.createElement("span");
+      pill.className = "spotlight-pill";
+      pill.innerHTML = '<span class="pulse-dot" aria-hidden="true"></span>';
+      const pillText = document.createElement("span");
+      pillText.textContent = item.etiqueta || secaoTitulo || "Destaque";
+      pill.appendChild(pillText);
+
+      const icon = document.createElement("div");
+      icon.className = "spotlight-icon";
+      icon.setAttribute("aria-hidden", "true");
+      icon.textContent = item.icone || "✨";
+
+      head.appendChild(pill);
+      head.appendChild(icon);
+
+      const body = document.createElement("div");
+      body.className = "spotlight-body";
+      const h2 = document.createElement("h2");
+      h2.textContent = item.titulo;
+      const p = document.createElement("p");
+      p.textContent = item.subtitulo || extractDomain(item.url);
+      body.appendChild(h2);
+      body.appendChild(p);
+
+      const actions = document.createElement("div");
+      actions.className = "spotlight-actions";
+
+      const cta = document.createElement("a");
+      cta.className = "spotlight-cta";
+      cta.href = item.url;
+      cta.target = "_blank";
+      cta.rel = "noopener noreferrer";
+      cta.innerHTML =
+        '<span>Acessar agora</span>' +
+        '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        '<line x1="7" y1="17" x2="17" y2="7"></line>' +
+        '<polyline points="7 7 17 7 17 17"></polyline>' +
+        "</svg>";
+      attachPopupClick(cta, item.url);
+
+      const copyBtn = document.createElement("button");
+      copyBtn.type = "button";
+      copyBtn.className = "spotlight-copy";
+      copyBtn.title = `Copiar link: ${item.titulo}`;
+      copyBtn.setAttribute("aria-label", `Copiar link de ${item.titulo}`);
+      copyBtn.innerHTML =
+        '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+        '<rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>' +
+        '<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>' +
+        "</svg>";
+      copyBtn.addEventListener("click", () => {
+        copyText(item.url, `Link "${item.titulo}" copiado!`);
+      });
+
+      actions.appendChild(cta);
+      actions.appendChild(copyBtn);
+
+      slot.appendChild(head);
+      slot.appendChild(body);
+      slot.appendChild(actions);
+    }
+
+    function renderProfileMeta(secoes) {
+      const metaEl = document.getElementById("profileMeta");
+      metaEl.innerHTML = "";
+      const totalLinks = secoes.reduce((sum, s) => sum + (s.links ? s.links.length : 0), 0);
+
+      const chips = [
+        `📂 ${secoes.length} ${secoes.length === 1 ? "categoria" : "categorias"}`,
+        `🔗 ${totalLinks} ${totalLinks === 1 ? "link" : "links"} disponíveis`,
+        "🌐 Cultura Livre & REA"
+      ];
+
+      chips.forEach(text => {
+        const span = document.createElement("span");
+        span.className = "meta-chip";
+        span.textContent = text;
+        metaEl.appendChild(span);
+      });
+    }
+
     function renderFilters(secoes) {
       const filtersEl = document.getElementById("sectionFilters");
       filtersEl.innerHTML = "";
@@ -758,8 +1290,14 @@
         return;
       }
 
-      const items = [{ id: "all", label: "Todos", icone: "" }].concat(
-        secoes.map((s, idx) => ({ id: String(idx), label: s.titulo, icone: s.icone || "" }))
+      const totalLinks = secoes.reduce((sum, s) => sum + (s.links ? s.links.length : 0), 0);
+      const items = [{ id: "all", label: "Todos", icone: "✦", count: totalLinks }].concat(
+        secoes.map((s, idx) => ({
+          id: String(idx),
+          label: s.titulo,
+          icone: s.icone || "",
+          count: (s.links || []).length
+        }))
       );
 
       items.forEach(item => {
@@ -768,7 +1306,17 @@
         btn.className = "filter-pill" + (activeFilter === item.id ? " active" : "");
         btn.setAttribute("role", "tab");
         btn.setAttribute("aria-selected", activeFilter === item.id ? "true" : "false");
-        btn.textContent = item.icone ? `${item.icone} ${item.label}` : item.label;
+
+        const labelSpan = document.createElement("span");
+        labelSpan.textContent = item.icone ? `${item.icone} ${item.label}` : item.label;
+
+        const countSpan = document.createElement("span");
+        countSpan.className = "pill-count";
+        countSpan.textContent = String(item.count);
+
+        btn.appendChild(labelSpan);
+        btn.appendChild(countSpan);
+
         btn.addEventListener("click", () => {
           activeFilter = item.id;
           renderFilters(secoes);
@@ -789,32 +1337,69 @@
         sectionEl.className = "section-block";
         sectionEl.style.animationDelay = `${idx * 0.06}s`;
 
+        const headerEl = document.createElement("div");
+        headerEl.className = "section-header";
+
         const titleEl = document.createElement("h2");
         titleEl.className = "section-title";
         titleEl.textContent = `${secao.icone ? secao.icone + " " : ""}${secao.titulo}`;
-        sectionEl.appendChild(titleEl);
 
+        const lineEl = document.createElement("span");
+        lineEl.className = "section-line";
+        lineEl.setAttribute("aria-hidden", "true");
+
+        headerEl.appendChild(titleEl);
+        headerEl.appendChild(lineEl);
+        sectionEl.appendChild(headerEl);
+
+        const links = secao.links || [];
         const navEl = document.createElement("nav");
-        navEl.className = "links-list";
+        navEl.className = "bento-grid" + (links.length === 2 || links.length === 4 ? " two-cols" : links.length === 1 ? " one-col" : "");
         navEl.setAttribute("aria-label", secao.titulo);
 
-        (secao.links || []).forEach(item => {
-          const row = document.createElement("div");
-          row.className = "link-row";
+        links.forEach(item => {
+          const wrapper = document.createElement("div");
+          wrapper.className = "card-wrapper";
 
           const a = document.createElement("a");
-          a.className = "link-card" + (item.destaque ? " featured" : "");
+          a.className = "bento-card" + (item.destaque ? " featured" : "");
           a.href = item.url;
           a.target = "_blank";
           a.rel = "noopener noreferrer";
+          attachPopupClick(a, item.url);
+
+          a.addEventListener("mousemove", e => {
+            const rect = a.getBoundingClientRect();
+            a.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+            a.style.setProperty("--my", `${e.clientY - rect.top}px`);
+          });
+
+          const top = document.createElement("div");
+          top.className = "card-top";
 
           const iconSpan = document.createElement("span");
           iconSpan.className = "link-icon";
           iconSpan.setAttribute("aria-hidden", "true");
           iconSpan.textContent = item.icone || "🔗";
 
-          const textDiv = document.createElement("div");
-          textDiv.className = "link-text";
+          const spacer = document.createElement("div");
+          spacer.className = "card-corner-spacer";
+
+          const arrowSpan = document.createElement("span");
+          arrowSpan.className = "link-arrow";
+          arrowSpan.setAttribute("aria-hidden", "true");
+          arrowSpan.innerHTML =
+            '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' +
+            '<line x1="7" y1="17" x2="17" y2="7"></line>' +
+            '<polyline points="7 7 17 7 17 17"></polyline>' +
+            "</svg>";
+
+          spacer.appendChild(arrowSpan);
+          top.appendChild(iconSpan);
+          top.appendChild(spacer);
+
+          const body = document.createElement("div");
+          body.className = "card-body";
 
           const titleLine = document.createElement("div");
           titleLine.className = "link-title-line";
@@ -831,26 +1416,25 @@
             titleLine.appendChild(badge);
           }
 
-          textDiv.appendChild(titleLine);
+          body.appendChild(titleLine);
 
           if (item.subtitulo) {
             const subSpan = document.createElement("span");
             subSpan.className = "link-subtitle";
             subSpan.textContent = item.subtitulo;
-            textDiv.appendChild(subSpan);
+            body.appendChild(subSpan);
           }
 
-          a.appendChild(iconSpan);
-          a.appendChild(textDiv);
+          const cardFooter = document.createElement("div");
+          cardFooter.className = "card-footer";
+          const domainTag = document.createElement("span");
+          domainTag.className = "domain-tag";
+          domainTag.textContent = extractDomain(item.url);
+          cardFooter.appendChild(domainTag);
 
-          const arrowSpan = document.createElement("span");
-          arrowSpan.className = "link-arrow";
-          arrowSpan.setAttribute("aria-hidden", "true");
-          arrowSpan.innerHTML =
-            '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' +
-            '<line x1="7" y1="17" x2="17" y2="7"></line>' +
-            '<polyline points="7 7 17 7 17 17"></polyline>' +
-            "</svg>";
+          a.appendChild(top);
+          a.appendChild(body);
+          a.appendChild(cardFooter);
 
           const copyBtn = document.createElement("button");
           copyBtn.type = "button";
@@ -868,10 +1452,9 @@
             copyText(item.url, `Link "${item.titulo}" copiado!`);
           });
 
-          row.appendChild(a);
-          row.appendChild(arrowSpan);
-          row.appendChild(copyBtn);
-          navEl.appendChild(row);
+          wrapper.appendChild(a);
+          wrapper.appendChild(copyBtn);
+          navEl.appendChild(wrapper);
         });
 
         sectionEl.appendChild(navEl);
@@ -895,8 +1478,11 @@
       document.getElementById("bio").textContent = data.bio || "";
       document.getElementById("rodape").textContent = data.rodape || "";
 
-      renderFilters(data.secoes || []);
-      renderSections(data.secoes || []);
+      const secoes = data.secoes || [];
+      renderProfileMeta(secoes);
+      renderSpotlight(secoes);
+      renderFilters(secoes);
+      renderSections(secoes);
     }
 
     initTheme();

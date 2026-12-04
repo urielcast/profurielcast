@@ -1,10 +1,10 @@
 # Prof. Uriel Castellanos — Página de Links
 
-Página pessoal de links acadêmicos, sala de videoconferências e Recursos Educacionais Abertos (REA), publicada via **GitHub Pages**.
+Página pessoal de links acadêmicos, sala de videoconferências e Recursos Educacionais Abertos (REA), publicada via **GitHub Pages** em [urielcast.github.io/profurielcast](https://urielcast.github.io/profurielcast/).
 
 ## Estrutura do repositório
 
-- **`index.html`**: página principal com visual responsivo, tema claro/escuro, filtros por categoria, botão de compartilhar e cópia rápida de cada link. Você **não precisa editar este arquivo** para adicionar ou alterar links.
+- **`index.html`**: página principal em formato **Bento Grid** com paleta inspirada nas cores de 2027 (*Aqua Splash* da Pantone + *Luminous Blue* e *Meadowland Green* da WGSN/Coloro), cartão de destaque no topo, tema claro/escuro, filtros por categoria com contagem, abertura dos links em janela pop-up grande no computador (e nova aba no celular), botão de compartilhar e cópia rápida de cada link. Você **não precisa editar este arquivo** para adicionar ou alterar links.
 - **`links.json`**: arquivo de dados onde ficam seu nome, bio, foto, rodapé, seções e todos os links. É o único arquivo que você precisa alterar no dia a dia.
 - **`README.md`**: este guia rápido de atualização.
 

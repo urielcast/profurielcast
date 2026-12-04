@@ -31,6 +31,12 @@
           "subtitulo": "Repositórios e projetos abertos",
           "icone": "💻",
           "url": "https://github.com/urielcast"
+        },
+        {
+          "titulo": "Calendário UESC 2027",
+          "subtitulo": "Calendário 2027",
+          "icone": "📆",
+          "url": "https://urielcast.github.io/Calendario-2027-UESC/"
         }
       ]
     },

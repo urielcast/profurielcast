@@ -75,6 +75,12 @@
           "icone": "📐",
           "url": "https://urielcast.github.io/historia-da-matematica/"
         }
+        {
+          "titulo": "Arte e Educação Matemática",
+          "subtitulo": "Coletânea de Temáticas Didáticas",
+          "icone": "🔗",
+          "url": "https://github.com/urielcast/arteeeducacaomatematica"
+        }
       ]
     }
   ]
